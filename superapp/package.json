@@ -1,0 +1,28 @@
+{
+  "name": "awesome-bangladesh-superapp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Awesome Bangladesh super app: database, seed data and media pipeline (Phase 1–2). The Next.js app lands here in Phase 3.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "db:seed:generate": "node scripts/generate-seed-sql.ts",
+    "db:test": "bash scripts/test-db.sh",
+    "media:seed": "node --env-file-if-exists=.env.local scripts/seed-media.ts",
+    "media:seed:dry": "node --env-file-if-exists=.env.local scripts/seed-media.ts --dry-run",
+    "test": "node --test scripts/lib/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1187.0",
+    "@supabase/supabase-js": "^2.120.0",
+    "blurhash": "^2.0.5",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.0"
+  }
+}
