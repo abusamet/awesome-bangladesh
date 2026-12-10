@@ -1,0 +1,47 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource/noto-sans-bengali/400.css';
+@import '@fontsource/noto-sans-bengali/600.css';
+@import '@fontsource/noto-sans-bengali/700.css';
+
+@theme {
+  --color-emerald: #006a4e;
+  --color-emerald-700: #004d38;
+  --color-emerald-50: #e6f2ee;
+  --color-crimson: #f42a41;
+  --color-crimson-700: #c21830;
+  --color-crimson-50: #fdeaec;
+  --color-terracotta: #c45b3b;
+  --color-terracotta-700: #a8452b;
+  --color-gold: #d4a017;
+  --color-paper: #f8f7f4;
+  --color-ink: #0f172a;
+  --font-sans: 'Inter Variable', 'Noto Sans Bengali', ui-sans-serif, system-ui, sans-serif;
+  --radius-bento: 1.5rem;
+}
+
+html { background: var(--color-paper); color: var(--color-ink); }
+html[lang='bn'] body { line-height: 1.7; }
+html[lang='en'] body { line-height: 1.55; }
+:focus-visible { outline: 2px solid var(--color-emerald); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+.glass { background: rgb(255 255 255 / 0.72); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+.bento { border-radius: var(--radius-bento); background: white; border: 1px solid rgb(15 23 42 / 0.06); }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+
+/* Wikipedia article body */
+.wiki-content { font-size: 1.05rem; }
+.wiki-content h2 { font-size: 1.5rem; font-weight: 800; margin: 2rem 0 .75rem; scroll-margin-top: 5rem; }
+.wiki-content h3 { font-size: 1.2rem; font-weight: 700; margin: 1.5rem 0 .5rem; scroll-margin-top: 5rem; }
+.wiki-content p { margin: .75rem 0; }
+.wiki-content a { color: var(--color-emerald-700); text-decoration: underline; text-underline-offset: 2px; }
+.wiki-content ul, .wiki-content ol { margin: .5rem 0 .5rem 1.5rem; list-style: revert; }
+.wiki-content table { display: block; overflow-x: auto; border-collapse: collapse; margin: 1rem 0; font-size: .9rem; max-width: 100%; }
+.wiki-content th, .wiki-content td { border: 1px solid rgb(15 23 42 / .1); padding: .35rem .6rem; vertical-align: top; }
+.wiki-content img { max-width: 100%; height: auto; border-radius: .5rem; }
+.wiki-content figure, .wiki-content .infobox, .wiki-content .thumb { margin: 1rem 0; }
+.wiki-content .infobox { float: right; max-width: 320px; margin-left: 1.25rem; background: white; border-radius: 1rem; }
+@media (max-width: 640px) { .wiki-content .infobox { float: none; max-width: 100%; margin-left: 0; } }
+.wiki-content .mw-editsection, .wiki-content .navbox, .wiki-content .metadata, .wiki-content .noprint, .wiki-content .mw-empty-elt { display: none; }
+.wiki-content sup.reference { font-size: .7em; }
